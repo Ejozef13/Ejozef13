@@ -2,8 +2,6 @@
 
 I'm **Enrique Mezarina Rodriguez**, a Computer Science student at **George Mason University**.
 
-I'm also studying **Mathematics** as a minor. I build local AI tools for things I do every day, like practicing code, finding music and searching my notes. My favorite part is testing where they break. Can a model spot a bug without running the code? Does the best music recommender still win when the catalog changes?
-
 ## 🐸 Projects
 
 **[AM — Code Analysis & Automated Testing](https://github.com/Ejozef13/AM)** — I turn study notes into debugging exercises for Python, Java, C and C++. Python’s AST module and Tree-sitter inspect the code structure, while restricted Docker containers run submissions against reference solutions. In a [comparison of four methods](https://github.com/Ejozef13/AM/blob/main/benchmarks/results.md) on 20 synthetic Python programs, static rules caught **7 of 15 faults**. Adding the local model alone caught no more. Running the code brought that to **11 of 15**, with no false alarms on the five correct programs.

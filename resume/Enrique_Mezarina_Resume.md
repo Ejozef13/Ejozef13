@@ -7,7 +7,7 @@ Woodbridge, VA | 703-955-6932 | ejmr413@gmail.com | [github.com/Ejozef13](https:
 
 **Relevant coursework:**  Data Structures and Algorithms
 
-**Northern Virginia Community College**  — A.S. in Computer Science | Fall 2025 | GPA: 3.15
+**Northern Virginia Community College**  — A.S. in Computer Science | Fall 2025
 
 ## TECHNICAL SKILLS
 
